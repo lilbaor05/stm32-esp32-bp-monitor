@@ -1,0 +1,47 @@
+# Local AI / IDE configs & machine-specific paths
+.claude/
+.gemini/
+.vscode/settings.json
+**/.vscode/settings.json
+**/.vscode/*.log
+.cache/
+**/.cache/
+
+# ESP-IDF sensitive config & build artifacts (contains Wi-Fi SSID/password & API token)
+sdkconfig
+sdkconfig.old
+**/sdkconfig
+**/sdkconfig.old
+build/
+**/build/
+managed_components/
+**/managed_components/
+
+# Compiled firmware & test binaries
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.exe
+
+# Python virtual environments, caches & runtime SQLite databases
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS clutter
+.DS_Store
+Thumbs.db

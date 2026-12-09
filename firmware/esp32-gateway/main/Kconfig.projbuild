@@ -1,0 +1,21 @@
+menu "BP Monitor: local web test"
+    config BP_WIFI_SSID
+        string "Wi-Fi SSID (ESP32 and laptop on same LAN)"
+        default ""
+
+    config BP_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+
+    config BP_SERVER_URL
+        string "FastAPI /api/pressure URL (laptop LAN IP, NOT localhost)"
+        default "http://192.168.1.100:8000/api/pressure"
+
+    config BP_DEVICE_ID
+        string "Device ID"
+        default "BP_ESP32_01"
+
+    config BP_API_TOKEN
+        string "Local demo API token (match server environment)"
+        default "bp-local-demo-token"
+endmenu
